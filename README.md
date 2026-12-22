@@ -1,5 +1,7 @@
 # 心臟衰竭再入院預測
 
+[English](README.en.md)
+
 用 3000 筆心臟衰竭病患資料，預測 30 天內會不會再入院，也預測 BNP 數值。
 
 資料集是課程提供的，第一次執行會自動下載成 `D01_heart_failure_readmission_dataset.csv`。
